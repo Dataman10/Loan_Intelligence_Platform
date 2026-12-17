@@ -1,0 +1,3 @@
+models:
+  classifier: "models/stage_1_rf_classifier_pipeline.pkl"
+  regressor: "models/stage_2_rf_regression_pipeline.pkl"
